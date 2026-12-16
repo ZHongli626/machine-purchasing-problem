@@ -32,6 +32,13 @@ python solver.py --total-machines 9 --budget 105 --prices 5 10 15 20
 
 ### Example equations
 
-5 * x1 + 10 * x2 + 15 * x3 + 20 * x4 = 105
-x1 + x2 + x3 + x4 = 9
-x1, x2, x3, x4 are natural numbers
+Let $x_1, x_2, x_3, x_4$ be the quantities purchased at unit prices of 5, 10, 15, and 20, respectively.
+
+```math
+\begin{aligned}
+\text{Machine count} \quad x_1 + x_2 + x_3 + x_4 &= 9 \\
+\text{Budget} \quad 5x_1 + 10x_2 + 15x_3 + 20x_4 &= 105
+\end{aligned}
+```
+
+By default, each $x_i$ must be a positive integer. With `--allow-zero`, each $x_i$ may also be zero.
