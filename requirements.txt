@@ -1,0 +1,2 @@
+# No third-party packages are required.
+# The desktop interface uses tkinter, provided by Python with Tcl/Tk support.
